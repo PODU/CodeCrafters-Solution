@@ -1,0 +1,5 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+# This only uses Ruby's standard library, so there are no gems to list.
