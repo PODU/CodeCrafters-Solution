@@ -1,0 +1,14 @@
+# Database files used for testing
+*.db
+
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+.idea/
+.vscode/
