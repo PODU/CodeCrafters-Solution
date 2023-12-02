@@ -1,0 +1,9 @@
+[package]
+name = "codecrafters-http-server"
+version = "0.1.0"
+authors = ["Codecrafters <hello@codecrafters.io>"]
+edition = "2024"
+rust-version = "1.98"
+
+[dependencies]
+flate2 = "1.0" # gzip for Content-Encoding; the standard library has no zlib
