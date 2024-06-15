@@ -1,0 +1,6 @@
+[project]
+name = "codecrafters-http-server"
+version = "0.1.0"
+requires-python = ">=3.14"
+# Only the standard library: sockets, threads and gzip are all built in.
+dependencies = []
