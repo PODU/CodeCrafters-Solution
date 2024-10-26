@@ -1,0 +1,14 @@
+# Downloaded pieces and files
+/piece-*
+
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+.idea/
+.vscode/
