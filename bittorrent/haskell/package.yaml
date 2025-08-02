@@ -1,0 +1,26 @@
+name: codecrafters-bittorrent
+version: 0.1.0.0
+license: BSD3
+
+dependencies:
+  - base >= 4.18 && < 5
+  - bytestring
+  - containers
+  - cryptohash-sha1
+  - http-client
+  - http-client-tls
+  - http-types
+  - network
+  - random
+  - stm
+  - text
+
+executables:
+  codecrafters-bittorrent-exe:
+    main: Main.hs
+    source-dirs: app
+    ghc-options:
+      - -Wall
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
