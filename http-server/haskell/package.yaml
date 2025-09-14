@@ -1,0 +1,21 @@
+name: codecrafters-http-server
+version: 0.1.0.0
+license: BSD3
+
+dependencies:
+  - base >= 4.18 && < 5
+  - bytestring
+  - directory
+  - filepath
+  - network
+  - zlib
+
+executables:
+  codecrafters-http-server-exe:
+    main: Main.hs
+    source-dirs: app
+    ghc-options:
+      - -Wall
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
