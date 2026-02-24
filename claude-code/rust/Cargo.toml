@@ -1,0 +1,12 @@
+[package]
+name = "codecrafters-claude-code"
+version = "0.1.0"
+authors = ["Codecrafters <hello@codecrafters.io>"]
+edition = "2024"
+rust-version = "1.98"
+
+[dependencies]
+anyhow = "1.0"                                          # error handling
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] } # HTTP for the chat API and the LSP transport
+serde = { version = "1.0", features = ["derive"] }      # request body serialization
+serde_json = { version = "1.0", features = ["preserve_order"] } # JSON, keeping key order like Jackson
