@@ -1,0 +1,3 @@
+* text=auto
+*.torrent binary*.sh text eol=lf
+*.torrent binary
