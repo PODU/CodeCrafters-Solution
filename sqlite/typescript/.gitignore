@@ -1,0 +1,4 @@
+node_modules/
+
+# Database files used for testing
+*.db
