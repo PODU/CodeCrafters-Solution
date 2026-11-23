@@ -1,0 +1,15 @@
+# Set this to true if you want debug logs.
+#
+# These can be VERY verbose, so we suggest turning them off
+# unless you really need them.
+debug: false
+
+# Use this to change the Rust version used to run your code
+# on Codecrafters.
+#
+# Available versions: rust-1.96
+buildpack: rust-1.96
+
+# Older name for the same setting, kept for CodeCrafters tooling that still
+# reads it. Keep it equal to buildpack.
+language_pack: rust-1.96
