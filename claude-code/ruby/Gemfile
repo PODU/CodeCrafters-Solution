@@ -1,0 +1,5 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+# No gems: the chat API is plain HTTP and JSON, sent with net/http and json from the standard library.
