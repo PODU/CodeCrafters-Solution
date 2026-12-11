@@ -1,0 +1,15 @@
+# Set this to true if you want debug logs.
+#
+# These can be VERY verbose, so we suggest turning them off
+# unless you really need them.
+debug: false
+
+# Use this to change the Go version used to run your code
+# on Codecrafters.
+#
+# Available versions: go-1.26
+buildpack: go-1.26
+
+# Older name for the same setting, kept for CodeCrafters tooling that still
+# reads it. Keep it equal to buildpack.
+language_pack: go-1.26
