@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+.codecrafters/** text eol=lf
+*.yml text eol=lf
+go.mod text eol=lf
+go.sum text eol=lf
+Cargo.toml text eol=lf
+Cargo.lock text eol=lf
