@@ -1,0 +1,12 @@
+{
+  "name": "@codecrafters/firewall",
+  "description": "Build your own Firewall challenge, from CodeCrafters",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run app/main.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

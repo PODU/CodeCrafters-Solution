@@ -1,0 +1,3 @@
+* text=auto
+*.sh text eol=lf
+.codecrafters/* text eol=lf
