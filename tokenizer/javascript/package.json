@@ -1,0 +1,6 @@
+{
+  "name": "@codecrafters/tokenizer",
+  "description": "Build your own Tokenizer challenge, from CodeCrafters",
+  "version": "1.0.0",
+  "type": "module"
+}
